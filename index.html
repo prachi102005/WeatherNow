@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌦️ WeatherNow</h1>
+        <p class="subtitle">Your City Weather Dashboard</p>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter City Name"
+       onkeydown="if(event.key === 'Enter') getWeather()">
+            <button onclick="getWeather()">Search</button>
+        </div>
+         <p id="loading" style="display:none;">Loading Weather...</p>
+        <div class="weather-card">
+
+            <h2 id="cityName">Mumbai</h2>
+
+            <div class="weather-icon">☀️</div>
+
+            <h1 id="temperature">30°C</h1>
+
+            <p id="condition">Sunny</p>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">65%</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>💨 Wind Speed</h3>
+                    <div class="detail-box">
+                      <h3>🌡️ Feels Like</h3>
+                      <p id="feelsLike">--°C</p>
+                    </div>
+                    <p id="wind">12 km/h</p>
+                </div>
+
+            </div>
+
+        </div>
+          
+        <div class="forecast-section">
+
+          <h2>📅 7-Day Weather Forecast</h2>
+
+        <div class="forecast-container" id="forecastContainer">
+
+    </div>
+
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

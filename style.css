@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("bgimage.jpg") center center / cover no-repeat fixed;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.container > h1 {
+    color: #17365D;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #17365D;
+    color: white;
+    cursor: pointer;
+}
+
+.weather-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.weather-card h2 {
+    color: #17365D;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+.weather-card h1 {
+    font-size: 45px;
+    color: #17365D;
+}
+
+.weather-card > p {
+    margin: 10px;
+    color: #555;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.detail-box {
+    background: #EAF3FF;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.detail-box h3 {
+    font-size: 16px;
+    color: #17365D;
+}
+
+.detail-box p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* 7-Day Weather Forecast */
+
+.forecast-section {
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.forecast-section h2 {
+    color: #17365D;
+    margin-bottom: 20px;
+}
+
+.forecast-container {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.forecast-card {
+    background: #EAF3FF;
+    padding: 10px 5px;
+    border-radius: 12px;
+    flex: 0 0 76px;
+    min-width: 0;
+}
+
+.forecast-card h3 {
+    color: #17365D;
+    font-size: 15px;
+}
+
+.forecast-icon {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.forecast-card p {
+    font-size: 13px;
+    color: #333;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+    .details {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+}
